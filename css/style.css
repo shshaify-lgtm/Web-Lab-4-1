@@ -1,0 +1,24 @@
+body {
+    background-color: lightgreen;
+}
+
+img {
+    float: left;
+}
+nav {
+    clear:both;
+}
+#wrapper {
+    padding-left: 150px;
+    padding-right: 150px;
+}
+main {
+    background-color: rgb(200, 232, 202);
+    padding: 10px;
+    border-radius: 25px;
+}
+
+footer {
+    font-size: small;
+    text-align: center;
+}
